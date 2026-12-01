@@ -1,43 +1,10 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "30/11/2026, 7:34:15 pm",
+  "updatedAt": "1/12/2026, 8:28:19 am",
   "total_matches": 40,
-  "live_matches": 1,
-  "upcoming_matches": 39,
+  "live_matches": 0,
+  "upcoming_matches": 40,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "Mi Emirates Vs Abu Dhabi Knight Riders",
-      "tournament": null,
-      "match_id": "4251061",
-      "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251061_53162_MIE_ADKR_FC-APP.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
     {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh",
@@ -65,25 +32,6 @@
       "status": "UPCOMING",
       "startTime": "01:40:00 PM 01-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/WBBL-Mini.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Football",
-      "title": "RCD Espanyol vs Getafe CF",
-      "tournament": "LALIGA 2026-27",
-      "match_id": "4247700",
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 01-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247700_53004_ESL_GEF_FC-Web.png",
       "language": null,
       "streams": {
         "primary": null,
@@ -153,6 +101,25 @@
       "auto_streams": null
     },
     {
+      "category": "Cricket",
+      "title": "Gulf Giants vs Sharjah Warriorz",
+      "tournament": "DP World ILT20 2026",
+      "match_id": "4251062",
+      "status": "UPCOMING",
+      "startTime": "08:00:00 PM 01-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
       "category": "Football",
       "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC",
       "tournament": "AFC Champions League Elite 2026-27",
@@ -210,25 +177,6 @@
       "auto_streams": null
     },
     {
-      "category": "Cricket",
-      "title": "Gulf Giants vs Sharjah Warriorz",
-      "tournament": "DP World ILT20 2026",
-      "match_id": "4251062",
-      "status": "UPCOMING",
-      "startTime": "08:00:00 PM 01-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
       "category": "Football",
       "title": "FC Bayern Munich vs Hertha BSC",
       "tournament": "DFB Pokal 2026-27",
@@ -248,13 +196,13 @@
       "auto_streams": null
     },
     {
-      "category": "Golf",
-      "title": "NY vs DET",
-      "tournament": "WTGL 2026",
-      "match_id": "4250618",
+      "category": "Cricket",
+      "title": "Australia vs England",
+      "tournament": "England tour of Australia, 2026",
+      "match_id": "4250647",
       "status": "UPCOMING",
-      "startTime": "06:30:00 AM 02-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
+      "startTime": "01:45:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/wevb.png",
       "language": null,
       "streams": {
         "primary": null,
@@ -267,13 +215,13 @@
       "auto_streams": null
     },
     {
-      "category": "Cricket",
-      "title": "Australia vs England",
-      "tournament": "England tour of Australia, 2026",
-      "match_id": "4250647",
+      "category": "Golf",
+      "title": "NY vs DET",
+      "tournament": "WTGL 2026",
+      "match_id": "4250618",
       "status": "UPCOMING",
-      "startTime": "01:45:00 PM 02-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/wevb.png",
+      "startTime": "06:30:00 AM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
       "language": null,
       "streams": {
         "primary": null,
@@ -768,6 +716,44 @@
       "status": "UPCOMING",
       "startTime": "11:00:00 PM 03-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250976_53025_AHS_DIR_FC-Web_1795077036118.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Golf",
+      "title": "Day 1 - World Feed",
+      "tournament": "Hero World Challenge 2026",
+      "match_id": "4251152",
+      "status": "UPCOMING",
+      "startTime": "12:00:00 AM 04-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge-2026-old.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Nepal vs Italy",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": "4251174",
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 04-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
       "language": null,
       "streams": {
         "primary": null,
