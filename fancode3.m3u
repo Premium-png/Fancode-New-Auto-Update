@@ -1,11 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Cricket",Australia Vs New Zealand
-https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211644996_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251184" tvg-name="Nepal Vs United Arab Emirates" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251184_53172_NEP_UAE_FC-App.png" group-title="Cricket",Nepal Vs United Arab Emirates
-https://in-mc-vod.fancode.com/mumbai/4251184_english_hls_5d9881d35a50721_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251185" tvg-name="Namibia Vs Kuwait" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web12.png" group-title="Cricket",Namibia Vs Kuwait
-https://in-mc-vod.fancode.com/mumbai/4251185_english_hls_c93a1a96f614032_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251337" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 1
-https://in-mc-vod.fancode.com/mumbai/4251337_english_hls_a88e90d7a752075_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251338" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 2
-https://in-mc-vod.fancode.com/mumbai/4251338_english_hls_2cda3c70b624295_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250655" tvg-name="Bangladesh Vs South Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="Cricket",Bangladesh Vs South Africa
+https://in-mc-vod.fancode.com/mumbai/4250655_english_hls_d0870eb8d191286_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251073" tvg-name="Gulf Giants Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251073_53162_DC_GG_FC-APP.jpg" group-title="Cricket",Gulf Giants Vs Dubai Capitals
+https://in-mc-vod.fancode.com/mumbai/4251073_english_hls_73d193f75482488_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251096" tvg-name="Majees Titans Vs Ias Invincibles" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251096_53163_MAT_IAI_fc-App.jpg" group-title="Cricket",Majees Titans Vs Ias Invincibles
+https://in-mc-vod.fancode.com/mumbai/4251096_english_hls_a01157962d96819_1ta-di_h264/1080p.m3u8
