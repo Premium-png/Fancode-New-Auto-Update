@@ -1,7 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Cricket",Australia Vs New Zealand
-https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211658441_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251423" tvg-name="Great Britain Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-App.jpg" group-title="Hockey",Great Britain Women Vs China Women
-https://in-mc-vod.fancode.com/mumbai/4251423_english_hls_9f5d8614a735956_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251345" tvg-name="Semi Final 1: Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Semi Final 1: Court 1
-https://in-mc-vod.fancode.com/mumbai/4251345_english_hls_9fce60110d49728_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="Cricket",South Africa Vs Bangladesh
+https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" group-title="Cricket",Desert Vipers Vs Abu Dhabi Knight Riders
+https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251099" tvg-name="Mustafa Fragrance House Strikers Vs Royal Oman Stallions" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251099_53163_MFR_ROS_fc-App.jpg" group-title="Cricket",Mustafa Fragrance House Strikers Vs Royal Oman Stallions
+https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250992" tvg-name="Al Nassr Fc Vs Al Shabab Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-App_1795077051491.png" group-title="Football",Al Nassr Fc Vs Al Shabab Fc
+https://in-mc-vod.fancode.com/mumbai/4250992_english_hls_fd6bd8aac836713_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4247727" tvg-name="[DRM] ENG | Malaga Vs Fc Barcelona" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-App.png" group-title="Football",[DRM] ENG | Malaga Vs Fc Barcelona
+https://in-mc-flive.fancode.com/mumbai/4247727_english_dash_77584_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4250893" tvg-name="Day 2   Featured Groups" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="Golf",Day 2   Featured Groups
+https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4247721" tvg-name="[DRM] ENG | Villarreal Cf Vs Rayo Vallecano" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-App.png" group-title="Football",[DRM] ENG | Villarreal Cf Vs Rayo Vallecano
+https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd
