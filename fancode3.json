@@ -1,47 +1,75 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "19/12/2026, 4:31:23 am",
+  "updatedAt": "19/12/2026, 7:24:18 am",
   "total_matches": 36,
-  "live_matches": 0,
-  "upcoming_matches": 36,
+  "live_matches": 2,
+  "upcoming_matches": 34,
   "matches": [
     {
       "category": "Cricket",
-      "title": "Tasmania Women vs Victoria Women",
-      "tournament": "Women's National Cricket League, 2026-27",
+      "title": "Tasmania Women Vs Victoria Women",
+      "tournament": null,
       "match_id": "4249538",
-      "status": "UPCOMING",
-      "startTime": "05:00:00 AM 19-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
-      "title": "New Zealand vs Australia",
-      "tournament": "New Zealand tour of Australia, 2026-27",
+      "title": "New Zealand Vs Australia",
+      "tournament": null,
       "match_id": "4250960",
-      "status": "PAUSED",
-      "startTime": "06:00:00 AM 17-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
@@ -368,44 +396,6 @@
     },
     {
       "category": "Football",
-      "title": "Aston Villa Women vs London City Lionesses",
-      "tournament": "Barclays Women's Super League 2026-27",
-      "match_id": "4250783",
-      "status": "UPCOMING",
-      "startTime": "06:15:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250783_53038_AST-W_LCL_fc-web.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Football",
-      "title": "Brighton and Hove Albion Women vs Chelsea F.C. Women",
-      "tournament": "Barclays Women's Super League 2026-27",
-      "match_id": "4250784",
-      "status": "UPCOMING",
-      "startTime": "06:15:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250784_53038_BHA-W_CHE-W_fc-web.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Football",
       "title": "FC Barcelona vs Real Sociedad",
       "tournament": "LALIGA 2026-27",
       "match_id": "4247730",
@@ -444,12 +434,31 @@
     },
     {
       "category": "Football",
-      "title": "Almería vs Real Valladolid",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": "4251622",
+      "title": "Aston Villa Women vs London City Lionesses",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": "4250783",
       "status": "UPCOMING",
-      "startTime": "01:30:00 AM 20-12-2026",
-      "image": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_APP.png",
+      "startTime": "06:15:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250783_53038_AST-W_LCL_fc-web.jpg",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Football",
+      "title": "Brighton and Hove Albion Women vs Chelsea F.C. Women",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": "4250784",
+      "status": "UPCOMING",
+      "startTime": "06:15:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250784_53038_BHA-W_CHE-W_fc-web.jpg",
       "language": null,
       "streams": {
         "primary": null,
@@ -469,6 +478,82 @@
       "status": "UPCOMING",
       "startTime": "10:00:00 AM 20-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Football",
+      "title": "Almería vs Real Valladolid",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": "4251622",
+      "status": "UPCOMING",
+      "startTime": "01:30:00 AM 20-12-2026",
+      "image": "https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_APP.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Philippines vs Thailand",
+      "tournament": "Thailand T20I Invitational 2026",
+      "match_id": "4251681",
+      "status": "UPCOMING",
+      "startTime": "08:00:00 AM 20-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Namibia vs United Arab Emirates",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": "4251198",
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 20-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251198_53172_NAM_UAE_FC-Web.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Cricket",
+      "title": "Italy vs Jersey",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": "4251199",
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 20-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
       "language": null,
       "streams": {
         "primary": null,
@@ -538,25 +623,6 @@
       "auto_streams": null
     },
     {
-      "category": "Cricket",
-      "title": "Philippines vs Thailand",
-      "tournament": "Thailand T20I Invitational 2026",
-      "match_id": "4251681",
-      "status": "UPCOMING",
-      "startTime": "08:00:00 AM 20-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
       "category": "Hockey",
       "title": "Belgium Women vs Netherlands Women",
       "tournament": "FIH Pro League Women's Season 8 2026",
@@ -583,44 +649,6 @@
       "status": "UPCOMING",
       "startTime": "09:30:00 PM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Cricket",
-      "title": "Namibia vs United Arab Emirates",
-      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "match_id": "4251198",
-      "status": "UPCOMING",
-      "startTime": "08:45:00 AM 20-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251198_53172_NAM_UAE_FC-Web.png",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Cricket",
-      "title": "Italy vs Jersey",
-      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "match_id": "4251199",
-      "status": "UPCOMING",
-      "startTime": "08:45:00 AM 20-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
       "language": null,
       "streams": {
         "primary": null,
