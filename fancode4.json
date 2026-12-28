@@ -2,13 +2,13 @@
     "author": "Amit",
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "source_last_updated": "05:52:28 AM 28-12-2026",
-    "generated_at": "2026-12-28 00:26:02",
+    "source_last_updated": "12:30:15 PM 28-12-2026",
+    "generated_at": "2026-12-28 07:06:02",
     "base_url": "https://allinonereborn2.online/fctest/",
     "fallback_mode": false,
     "total_matches": 37,
-    "live_matches_count": 1,
-    "upcoming_matches_count": 36,
+    "live_matches_count": 2,
+    "upcoming_matches_count": 35,
     "matches": [
         {
             "event_category": "Cricket",
@@ -38,19 +38,6 @@
         },
         {
             "event_category": "Cricket",
-            "match_id": 4251691,
-            "title": "ACME vs Walton (BCB D3 Trophy T20 2026-27)",
-            "match_name": "ACME vs Walton",
-            "event_name": "BCB D3 Trophy T20 2026-27",
-            "image": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg",
-            "team_1": "ACME",
-            "team_2": "Walton",
-            "status": "UPCOMING",
-            "startTime": "12:00:00 PM 28-12-2026",
-            "user-agent": null
-        },
-        {
-            "event_category": "Cricket",
             "match_id": 4251692,
             "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
             "match_name": "Fortune vs Seven Rings",
@@ -60,19 +47,6 @@
             "team_2": "Seven Rings",
             "status": "UPCOMING",
             "startTime": "05:30:00 PM 28-12-2026",
-            "user-agent": null
-        },
-        {
-            "event_category": "Football",
-            "match_id": 4249883,
-            "title": "Sydney FC vs Macarthur (A-League 2026-27)",
-            "match_name": "Sydney FC vs Macarthur",
-            "event_name": "A-League 2026-27",
-            "image": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
-            "team_1": "Sydney FC",
-            "team_2": "Macarthur",
-            "status": "UPCOMING",
-            "startTime": "01:30:00 PM 28-12-2026",
             "user-agent": null
         },
         {
@@ -86,6 +60,19 @@
             "team_2": "Melbourne Stars",
             "status": "UPCOMING",
             "startTime": "01:45:00 PM 29-12-2026",
+            "user-agent": null
+        },
+        {
+            "event_category": "Football",
+            "match_id": 4249883,
+            "title": "Sydney FC vs Macarthur (A-League 2026-27)",
+            "match_name": "Sydney FC vs Macarthur",
+            "event_name": "A-League 2026-27",
+            "image": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
+            "team_1": "Sydney FC",
+            "team_2": "Macarthur",
+            "status": "UPCOMING",
+            "startTime": "01:30:00 PM 28-12-2026",
             "user-agent": null
         },
         {
@@ -495,6 +482,24 @@
             "language": "English",
             "category": "Cricket",
             "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d025446_2ta-di_h264/index.m3u8"
+        },
+        {
+            "event_category": "Cricket",
+            "match_id": "4251691",
+            "title": "Acme Vs Walton",
+            "match_name": "Acme Vs Walton",
+            "event_name": null,
+            "image": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-App.jpg",
+            "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-App.jpg",
+            "team_1": null,
+            "team_2": null,
+            "status": "LIVE",
+            "startTime": null,
+            "user-agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "referer": "https://fancode.com/",
+            "language": "English",
+            "category": "Cricket",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251691_english_hls_49a135db7529213_1ta-di_h264/index.m3u8"
         }
     ]
 }
